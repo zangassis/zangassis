@@ -34,8 +34,6 @@ Here are some ideas to get you started:
 
 <div align="center">
 
----
-
 ### 📊 GitHub Statistics
 
 <img width="49%" src="https://github-stats-extended.vercel.app/api?username=zangassis&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
