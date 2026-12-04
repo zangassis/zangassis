@@ -23,3 +23,26 @@ Here are some ideas to get you started:
 <!--
 <strong>👨‍🎓 My resume: [Assis Zang](https://zangassis-profile.vercel.app/)</strong>
 -->
+
+### 🛠️ Tecnologias & Ferramentas
+
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+
+---
+
+<div align="center">
+
+---
+
+### 📊 GitHub Statistics
+
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=SimoneRamosZ&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=SimoneRamosZ&layout=compact&theme=tokyonight&hide_border=true" />
+
+### 🔥 Contribution Streak
+
+<img src="https://streak-stats.demolab.com?user=SimoneRamosZ&theme=tokyonight&hide_border=true" />
+
+</div>
