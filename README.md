@@ -38,11 +38,11 @@ Here are some ideas to get you started:
 
 ### 📊 GitHub Statistics
 
-<img width="49%" src="https://github-stats-extended.vercel.app/api?username=SimoneRamosZ&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=SimoneRamosZ&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=zangassis&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=zangassis&layout=compact&theme=tokyonight&hide_border=true" />
 
 ### 🔥 Contribution Streak
 
-<img src="https://streak-stats.demolab.com?user=SimoneRamosZ&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=zangassis&theme=tokyonight&hide_border=true" />
 
 </div>
